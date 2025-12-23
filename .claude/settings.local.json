@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(readme.txt)",
+      "Bash(\"C:\\Users\\justi\\OneDrive\\Documents\\ERM\\CUSTOMPLUGINS\\shower-designer-pro\\INSTALLATION.md\")",
+      "Bash(\"C:\\Users\\justi\\OneDrive\\Documents\\ERM\\CUSTOMPLUGINS\\shower-designer-pro\\assets\\js\\3d-engine.js\")",
+      "Bash(cat:*)",
+      "Bash(php -l:*)",
+      "Bash(php -r \"require_once ''C:\\Users\\justi\\OneDrive\\Documents\\ERM\\CUSTOMPLUGINS\\shower-designer-pro\\includes\\class-sdp-chatbot.php''; echo ''Class loads OK'';\")",
+      "Bash(for file in \"C:\\Users\\justi\\OneDrive\\Documents\\ERM\\CUSTOMPLUGINS\\shower-designer-pro\\includes\"/*.php)",
+      "Bash(done)",
+      "Bash(do php -l \"$file\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
